@@ -1,6 +1,6 @@
 <h3 align="center">Hey, nice to see you!<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="36"/></h3>
 <p align="center">Welcome to my GitHub page!<br>
-    I'm Artem, 21 year old. I'm Backend Developer, Bachelor of Computer Science and Master's student from <a href="https://en.wikipedia.org/wiki/Kharkiv" target="_blank"><img src="https://raw.githubusercontent.com/ArtemYo8283/ArtemYo/d7daf50025e6285e161fbb679061ba3e5d53e013/Images/ukraine.svg" width="15"/></a><b> Kharkiv, Ukraine</b>.</p>
+    I'm Artem, 23 year old. I'm Backend Developer, Master of Computer Science from <a href="https://en.wikipedia.org/wiki/Kharkiv" target="_blank"><img src="https://raw.githubusercontent.com/ArtemYo8283/ArtemYo/d7daf50025e6285e161fbb679061ba3e5d53e013/Images/ukraine.svg" width="15"/></a><b> Kharkiv, Ukraine</b>.</p>
 <p align="center">
     <a href="https://en.wikipedia.org/wiki/Ukrainian_language" target="_blank"><img src="https://raw.githubusercontent.com/ArtemYo8283/ArtemYo/d7daf50025e6285e161fbb679061ba3e5d53e013/Images/ukraine.svg" width="15"/></a><b> Ukrainian </b>— Native<br>
     <a href="https://en.wikipedia.org/wiki/English_language" target="_blank"><img src="https://raw.githubusercontent.com/ArtemYo8283/ArtemYo/d7daf50025e6285e161fbb679061ba3e5d53e013/Images/united-kingdom.svg" width="15"/></a><b> English </b>— B2 - Second main<br>
